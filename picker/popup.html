@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>🔀 Shuffle Slideshow</h1>
+      <p class="sub">for Google Photos</p>
+
+      <label class="row">
+        <span>Seconds per photo</span>
+        <input id="interval" type="number" min="0.5" max="60" step="0.5" value="4" />
+      </label>
+
+      <label class="check"><input id="loop" type="checkbox" checked /> <span>Loop forever</span></label>
+      <label class="check"><input id="crossfade" type="checkbox" checked /> <span>Crossfade transition</span></label>
+
+      <button id="start">▶ Pick photos &amp; start</button>
+      <p id="status" class="status"></p>
+      <p class="hint">
+        Opens Google's photo picker in a tab — choose photos or a whole album, and
+        the slideshow starts automatically. During playback: <b>Space</b> play/pause ·
+        <b>←/→</b> prev/next · <b>↑/↓</b> speed · <b>F</b> fullscreen · <b>S</b> reshuffle.
+      </p>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

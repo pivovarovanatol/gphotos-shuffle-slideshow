@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# build artifacts / packaging
+*.zip
+
+# editor / deps
+node_modules/
+.vscode/
+.idea/

@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Shuffle Slideshow for Google Photos",
+  "version": "1.2.1",
+  "description": "Play any open Google Photos album or view as a fullscreen slideshow in random (shuffled) order.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://photos.google.com/*"
+  ],
+  "action": {
+    "default_title": "Shuffle Slideshow",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

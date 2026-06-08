@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Shuffle Slideshow</title>
+    <link rel="stylesheet" href="slideshow.css" />
+  </head>
+  <body>
+    <div id="stageWrap">
+      <img id="stageA" class="stage front" alt="" />
+      <img id="stageB" class="stage" alt="" />
+    </div>
+
+    <div id="status" class="status" hidden></div>
+
+    <div id="controls" class="controls" hidden>
+      <button class="btn" data-act="prev" title="Previous (←)">⏮</button>
+      <button class="btn" data-act="play" title="Play / pause (Space)">⏸</button>
+      <button class="btn" data-act="next" title="Next (→)">⏭</button>
+      <span class="sep"></span>
+      <button class="btn" data-act="shuffle" title="Reshuffle (S)">🔀</button>
+      <span class="sep"></span>
+      <button class="btn" data-act="slower" title="Slower (↓)">−</button>
+      <span id="speed" class="label">4s</span>
+      <button class="btn" data-act="faster" title="Faster (↑)">+</button>
+      <span class="sep"></span>
+      <span id="counter" class="counter"></span>
+      <span class="sep"></span>
+      <button class="btn" data-act="full" title="Fullscreen (F)">⛶</button>
+    </div>
+
+    <div id="setup" class="setup">
+      <div class="card">
+        <h1>🔀 Shuffle Slideshow</h1>
+        <p id="step" class="step">Starting…</p>
+        <div id="pick" class="pick" hidden>
+          <p>
+            A <b>Google Photos</b> tab just opened. Pick the photos (or a whole
+            album), then come back here — the slideshow starts on its own.
+          </p>
+          <button id="reopen" class="btn-primary">Reopen picker</button>
+        </div>
+        <p id="err" class="err"></p>
+      </div>
+    </div>
+
+    <script src="slideshow.js"></script>
+  </body>
+</html>
