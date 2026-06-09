@@ -40,4 +40,4 @@ retrieve the photos you picked.
 
 ## Contact
 
-Questions: pivovarovanatol@gmail.com
+Questions: _add your contact email here_
